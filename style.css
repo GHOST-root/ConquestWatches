@@ -1,0 +1,1035 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    /* border: 0.5px solid red; */
+}
+
+li{
+    list-style: none;
+}
+
+a{
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.container{
+    width: 100%;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.navbar{
+    width: 90%;
+    height: 85px;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+
+.nav-logo{
+    width: auto;
+    height: 26px;
+}
+
+.nav-logo img{
+    width: auto;
+    height: 26px;
+}
+
+.nav-links{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.links{
+    display: flex;
+    gap: 65px;
+    justify-content: center;
+    align-items: center;
+}
+
+.links a{
+    font-family: Roboto;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 14px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: #555248;
+}
+
+.nav-icons{
+    display: flex;
+    gap: 23px;
+    width: auto;
+    height: 16px;
+    justify-content: center;
+    align-items: center;
+}
+
+.nav-icons i{
+    font-size: 16px;
+    color: #555248;
+}
+
+/* navbar end */
+
+.header{
+    width: 100%;
+    height: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.header-txt{
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.line{
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.linee{
+    width: 50px;
+    height: 1px;
+    background-color: #8B8371;
+    margin-left: -67px;
+}
+
+.line h1{
+    font-family: Playfair Display;
+    font-weight: 400;
+    font-size: 45px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: #1B1A17;
+}
+
+.other-txt{
+    display: flex;
+    flex-direction: column;
+    gap: 39px;
+}
+
+.other-txt h2{
+    font-family: Playfair Display;
+    font-weight: 400;
+    font-size: 30px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: #1B1A17;
+}
+
+.other-txt p{
+    font-family: Roboto;
+    font-weight: 300;
+    font-style: Light;
+    font-size: 14px;
+    line-height: 152%;
+    letter-spacing: 0%;
+    color: #1B1A17D1;
+}
+
+.other-txt button{
+    width: 205px;
+    height: 64px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #444240;
+    border: none;
+    color: #FFFF;
+    font-family: Roboto;
+    font-weight: 500;
+    font-size: 12px;
+    line-height: 100%;
+    letter-spacing: 5%;
+    text-transform: uppercase;
+    cursor: pointer;
+}
+
+.header-img{
+    width: auto;
+    height: 768px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.header-img img{
+    width: 502px;
+    height: 804px;
+    display: flex;
+}
+
+.r22{
+    display: flex;
+    gap: 6px;
+    align-items: center;
+    justify-content: center;
+    margin-top: -614px;
+}
+
+.lin{
+    width: 50px;
+    height: 1px;
+    background-color: #8B8371;
+    margin-right: -55px;
+}
+
+.r22 h4{
+    font-family: Prata;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: #1B1A17;
+}
+
+.r22 i{
+    color: #1B1A17;
+    font-size: 13px;
+}
+
+.d{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    margin-top: 630px;
+}
+
+.lines{
+    width: 50px;
+    height: 1px;
+    background-color: #8B8371;
+    margin-left: -55px;
+}
+
+.d h4{
+    font-family: Prata;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: #1B1A17;
+}
+
+/* header end */
+
+.shop{
+    padding-top: 79px;
+    width: 100%;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 50px;
+    gap: 25px;
+}
+
+.shop h1{
+    font-family: Playfair Display;
+    font-weight: 400;
+    font-size: 32px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: #1B1A17;
+    text-align: center;
+}
+
+.all{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+.all-a{
+    font-family: Roboto;
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: #444240;
+    text-align: end;
+}
+
+.cards{
+    width: 90%;
+    height: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 34px;
+}
+
+.card{
+    width: 38%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 40px;
+}
+
+.card-txt{
+    width: 90%;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.ico{
+    display: flex;
+    align-items: center;
+    gap: 4px;
+}
+
+.card img{
+    width: 90%;
+}
+
+.s-line{
+    width: 30px;
+    height: 1px;
+    background-color: #8B8371;
+}
+
+.sb{
+    margin-top: 20px;
+    width: 90%;
+    display: flex;
+    gap: 18px;
+    align-items: center;
+}
+
+.card-txt h3{
+    font-family: Playfair Display;
+    font-weight: 700;
+    font-size: 14px;
+    line-height: 173%;
+    letter-spacing: 3%;
+    color: #1B1A17D1;
+}
+
+.ico h4{
+    font-family: Prata;
+    font-weight: 400;
+    font-size: 12px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: #1B1A17D1;
+}
+
+.sb p{
+    font-family: Playfair Display;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: #1B1A17;
+}
+
+.ico i{
+    opacity: 1;
+    border-width: 1px;
+    font-size: 10px;
+    color: #444240;
+}
+
+/* shop end */
+
+.catalog{
+    width: 100%;
+    height: auto;
+    justify-content: space-evenly;
+    align-items: center;
+    display: flex;
+    padding: 52px;
+    background-color: #FDFDFB;
+}
+
+.c-img{
+    width: 40%;
+}
+
+.c-img img{
+    width: 100%;
+}
+
+.c-txt{
+    width: 40%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 38px;
+}
+
+.c-txt h1{
+    font-family: Playfair Display;
+    font-weight: 400;
+    font-size: 32px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: #1B1A17;
+}
+
+.c-txt p{
+    font-family: Roboto;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 150%;
+    letter-spacing: 0%;
+    color: #444240;
+}
+
+.c-txt button{
+    width: 205px;
+    height: 64px;
+    background-color: #D4B098;
+    border: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    opacity: 80%;
+    font-family: Roboto;
+    font-weight: 500;
+    font-size: 12px;
+    line-height: 100%;
+    letter-spacing: 5%;
+    color: #FFFFFF;
+    cursor: pointer;
+}
+
+/* catalog end */
+
+.news{
+    width: 90%;
+    height: auto;
+    display: flex;
+    justify-content: space-between;
+    margin-top: 81px;
+}
+
+.news-txt{
+    width: 45%;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+
+.news-txt h1{
+    font-family: Playfair Display;
+    font-weight: 400;
+    font-size: 32px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: #1B1A17;
+}
+
+.news-txt p{
+    font-family: Roboto;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 170%;
+    letter-spacing: 0%;
+    color: #444240;
+}
+
+.news-txt b{
+    font-family: Roboto;
+    font-weight: 700;
+    font-size: 16px;
+    line-height: 170%;
+    letter-spacing: 0%;
+}
+
+.social{
+    width: auto;
+    height: auto;
+    display: flex;
+    margin-top: 250px;
+    gap: 18px;
+}
+
+.social i{
+    color: #5C5C50;
+    font-size: 23px;
+}
+
+.news-img{
+    display: flex;
+    gap: 10px;
+    width: 52.25%;
+}
+
+.h-img{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.h-img img{
+    width: 242px;
+    height: auto;
+}
+
+#image{
+    width: 377px;
+    height: auto;
+}
+
+/* news end */
+
+.footer{
+    margin-top: 90px;
+    width: 100%;
+    height: auto;
+    display: flex;
+    justify-content: space-evenly;
+    padding: 80px;
+    background-color: #444240;
+}
+
+.conquest{
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+}
+
+.conquest img{
+    width: 130px;
+    height: auto;
+}
+
+.con-links{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.con-links a{
+    font-family: Roboto;
+    font-weight: 400;
+    font-size: 12px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: #FFFFFFBF;
+}
+
+.f-links{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.f-links h2{
+    margin-bottom: 13px;
+    font-family: Roboto;
+    font-weight: 700;
+    font-size: 14px;
+    line-height: 100%;
+    letter-spacing: 7%;
+    text-transform: uppercase;
+    color: #FFFFFF;
+}
+
+.f-links a{
+    font-family: Roboto;
+    font-weight: 400;
+    font-size: 12px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: #FFFFFFBF;
+}
+
+/* ========== RESPONSIVE DESIGN ========== */
+
+/* Planshetlar uchun (768px - 1024px) */
+@media screen and (max-width: 1024px) {
+    .navbar{
+        width: 95%;
+        height: 70px;
+    }
+
+    .links{
+        gap: 35px;
+    }
+
+    .links a{
+        font-size: 13px;
+    }
+
+    /* Header */
+    .header{
+        flex-direction: column;
+        gap: 40px;
+        padding: 30px 20px;
+    }
+
+    .header-txt{
+        width: 90%;
+        align-items: center;
+        text-align: center;
+    }
+
+    .line h1{
+        font-size: 35px;
+    }
+
+    .linee{
+        margin-left: 0;
+    }
+
+    .other-txt h2{
+        font-size: 26px;
+    }
+
+    .header-img{
+        height: auto;
+        position: relative;
+    }
+
+    .header-img img{
+        width: 400px;
+        height: auto;
+    }
+
+    .r22{
+        margin-top: -500px;
+    }
+
+    .d{
+        margin-top: 500px;
+    }
+
+    /* Shop */
+    .cards{
+        flex-wrap: wrap;
+        gap: 30px;
+    }
+
+    .card{
+        width: 45%;
+        padding: 30px;
+    }
+
+    /* Catalog */
+    .catalog{
+        flex-direction: column;
+        gap: 40px;
+        padding: 40px 20px;
+    }
+
+    .c-img{
+        width: 80%;
+    }
+
+    .c-txt{
+        width: 80%;
+        align-items: center;
+        text-align: center;
+    }
+
+    /* News */
+    .news{
+        flex-direction: column;
+        gap: 50px;
+    }
+
+    .news-txt{
+        width: 100%;
+    }
+
+    .social{
+        margin-top: 50px;
+    }
+
+    .news-img{
+        width: 100%;
+        justify-content: center;
+    }
+
+    /* Footer */
+    .footer{
+        flex-wrap: wrap;
+        gap: 40px;
+        padding: 60px 40px;
+    }
+}
+
+/* Telefonlar uchun (max-width: 768px) */
+@media screen and (max-width: 768px) {
+    /* Navbar */
+    .navbar{
+        width: 95%;
+        height: 60px;
+        flex-wrap: wrap;
+        gap: 15px;
+        padding: 10px 0;
+    }
+
+    .nav-logo img{
+        height: 22px;
+    }
+
+    .nav-links{
+        order: 3;
+        width: 100%;
+    }
+
+    .links{
+        gap: 20px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .links a{
+        font-size: 12px;
+    }
+
+    .nav-icons{
+        gap: 18px;
+    }
+
+    .nav-icons i{
+        font-size: 14px;
+    }
+
+    /* Header */
+    .header{
+        padding: 20px 15px;
+        gap: 30px;
+    }
+
+    .header-txt{
+        width: 95%;
+    }
+
+    .line{
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .line h1{
+        font-size: 28px;
+    }
+
+    .linee{
+        display: none;
+    }
+
+    .other-txt{
+        gap: 25px;
+    }
+
+    .other-txt h2{
+        font-size: 22px;
+    }
+
+    .other-txt p{
+        font-size: 13px;
+        line-height: 160%;
+    }
+
+    .other-txt button{
+        width: 180px;
+        height: 55px;
+        font-size: 11px;
+    }
+
+    .header-img{
+        height: auto;
+    }
+
+    .header-img img{
+        width: 300px;
+        height: auto;
+    }
+
+    .r22{
+        margin-top: -380px;
+        flex-wrap: wrap;
+    }
+
+    .r22 h4{
+        font-size: 14px;
+    }
+
+    .lin{
+        display: none;
+    }
+
+    .d{
+        margin-top: 380px;
+        flex-wrap: wrap;
+    }
+
+    .d h4{
+        font-size: 14px;
+    }
+
+    .lines{
+        display: none;
+    }
+
+    /* Shop */
+    .shop{
+        padding: 40px 20px;
+        gap: 20px;
+    }
+
+    .shop h1{
+        font-size: 26px;
+    }
+
+    .all-a{
+        font-size: 14px;
+    }
+
+    .cards{
+        flex-direction: column;
+        width: 100%;
+        gap: 30px;
+    }
+
+    .card{
+        width: 90%;
+        padding: 25px;
+    }
+
+    .card-txt h3{
+        font-size: 13px;
+    }
+
+    .ico h4{
+        font-size: 11px;
+    }
+
+    .sb p{
+        font-size: 14px;
+    }
+
+    /* Catalog */
+    .catalog{
+        padding: 30px 15px;
+        gap: 30px;
+    }
+
+    .c-img{
+        width: 95%;
+    }
+
+    .c-txt{
+        width: 95%;
+        gap: 25px;
+    }
+
+    .c-txt h1{
+        font-size: 26px;
+    }
+
+    .c-txt p{
+        font-size: 14px;
+    }
+
+    .c-txt button{
+        width: 180px;
+        height: 55px;
+        font-size: 11px;
+    }
+
+    /* News */
+    .news{
+        width: 95%;
+        margin-top: 50px;
+        gap: 40px;
+    }
+
+    .news-txt{
+        width: 100%;
+        gap: 25px;
+    }
+
+    .news-txt h1{
+        font-size: 26px;
+    }
+
+    .news-txt p{
+        font-size: 14px;
+    }
+
+    .social{
+        margin-top: 30px;
+        gap: 15px;
+    }
+
+    .social i{
+        font-size: 20px;
+    }
+
+    .news-img{
+        width: 100%;
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .h-img{
+        flex-direction: row;
+        gap: 15px;
+    }
+
+    .h-img img{
+        width: 48%;
+    }
+
+    #image{
+        width: 100%;
+    }
+
+    /* Footer */
+    .footer{
+        flex-direction: column;
+        padding: 50px 25px;
+        gap: 35px;
+        align-items: flex-start;
+    }
+
+    .conquest img{
+        width: 110px;
+    }
+
+    .f-links h2{
+        font-size: 13px;
+        margin-bottom: 10px;
+    }
+
+    .f-links a{
+        font-size: 11px;
+    }
+
+    .con-links a{
+        font-size: 11px;
+    }
+}
+
+/* Kichik telefonlar uchun (max-width: 480px) */
+@media screen and (max-width: 480px) {
+    .navbar{
+        height: auto;
+        padding: 15px 0;
+    }
+
+    .nav-logo img{
+        height: 20px;
+    }
+
+    .links{
+        gap: 15px;
+    }
+
+    .links a{
+        font-size: 11px;
+    }
+
+    .nav-icons{
+        gap: 15px;
+    }
+
+    .nav-icons i{
+        font-size: 13px;
+    }
+
+    .line h1{
+        font-size: 24px;
+    }
+
+    .other-txt h2{
+        font-size: 20px;
+    }
+
+    .other-txt p{
+        font-size: 12px;
+    }
+
+    .other-txt button{
+        width: 160px;
+        height: 50px;
+        font-size: 10px;
+    }
+
+    .header-img img{
+        width: 250px;
+    }
+
+    .r22{
+        margin-top: -320px;
+    }
+
+    .r22 h4{
+        font-size: 12px;
+    }
+
+    .d{
+        margin-top: 320px;
+    }
+
+    .d h4{
+        font-size: 12px;
+    }
+
+    .shop h1{
+        font-size: 22px;
+    }
+
+    .card{
+        width: 100%;
+        padding: 20px;
+    }
+
+    .c-txt h1{
+        font-size: 22px;
+    }
+
+    .c-txt p{
+        font-size: 13px;
+    }
+
+    .c-txt button{
+        width: 160px;
+        height: 50px;
+    }
+
+    .news-txt h1{
+        font-size: 22px;
+    }
+
+    .news-txt p{
+        font-size: 13px;
+    }
+
+    .social i{
+        font-size: 18px;
+    }
+
+    .footer{
+        padding: 40px 20px;
+        justify-content: center;
+    }
+}
+
+/* the end */
